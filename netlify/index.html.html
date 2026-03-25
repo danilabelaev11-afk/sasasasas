@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>Северный морской путь · Интерактивная карта портов</title>
+    <meta name="description" content="Интерактивная карта Северного морского пути с подробной информацией о 10 ключевых портах России">
+    <meta name="keywords" content="Северный морской путь, СМП, порты, Арктика, Мурманск, Архангельск, интерактивная карта">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%230b3b4a'/%3E%3Ctext x='50' y='70' text-anchor='middle' fill='white' font-size='50' font-family='Arial'%3E🧊%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <div class="header">
+        <h1>🧊 Северный морской путь</h1>
+        <span>10 ключевых портов</span>
+    </div>
+    <div class="main-layout">
+        <div class="map-container">
+            <div id="map"></div>
+            <div class="map-overlay">👆 коснись порта или выбери в списке</div>
+        </div>
+        <div class="right-panel">
+            <div class="port-card" id="portCard">
+                <h2 id="portName">Мурманск</h2>
+                <div class="coords" id="portCoords">68.975° с.ш., 33.075° в.д.</div>
+                <div class="section-title">📌 Характеристика порта</div>
+                <div class="religion-desc" id="portDesc"></div>
+                <div class="section-title">❄️ Особенности навигации</div>
+                <div class="economy-desc" id="portFeatures"></div>
+            </div>
+            <div class="ports-list-panel">
+                <h3>🗂️ Порты СМП (нажми для выбора)</h3>
+                <div class="ports-grid" id="portsList"></div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-note">
+        📱 Карта адаптирована для телефонов • масштабируй жестами, порты кликабельны
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
